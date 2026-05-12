@@ -1,0 +1,50 @@
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #111;
+  color: #eee;
+}
+
+.app {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.game-wrap {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+#game {
+  border: 2px solid #555;
+  background: #000;
+}
+
+.panel {
+  min-width: 220px;
+}
+
+.help {
+  opacity: 0.8;
+  line-height: 1.6;
+}
+
+button {
+  appearance: none;
+  border: none;
+  background: #2a6df4;
+  color: #fff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #558bf3;
+}
